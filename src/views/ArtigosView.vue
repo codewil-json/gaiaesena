@@ -22,7 +22,7 @@
           <a href="#beneficio-incapacidade-inss">Benefício do INSS</a>
         </nav>
         <h2 id="guides-title" class="section-title reveal">Orientação jurídica para o dia a dia</h2>
-        <article id="inventario-heranca" class="guide-article reveal">
+        <article id="inventario-heranca" class="guide-article">
           <div class="article-meta">
             <span>Família e Sucessões</span>
             <span>Guia informativo</span>
@@ -254,7 +254,7 @@
           </p>
         </article>
 
-        <article id="divorcio-consensual-litigioso" class="guide-article reveal">
+        <article id="divorcio-consensual-litigioso" class="guide-article">
           <div class="article-meta">
             <span>Família e Sucessões</span>
             <span>Guia informativo</span>
@@ -292,7 +292,7 @@
           </a>
         </article>
 
-        <article id="guarda-e-convivencia" class="guide-article reveal">
+        <article id="guarda-e-convivencia" class="guide-article">
           <div class="article-meta">
             <span>Família e Sucessões</span>
             <span>Guia informativo</span>
@@ -331,7 +331,7 @@
           </a>
         </article>
 
-        <article id="verbas-rescisorias" class="guide-article reveal">
+        <article id="verbas-rescisorias" class="guide-article">
           <div class="article-meta">
             <span>Direito Trabalhista</span>
             <span>Guia informativo</span>
@@ -369,7 +369,7 @@
           </a>
         </article>
 
-        <article id="beneficio-incapacidade-inss" class="guide-article reveal">
+        <article id="beneficio-incapacidade-inss" class="guide-article">
           <div class="article-meta">
             <span>Direito Previdenciário</span>
             <span>Guia informativo</span>
@@ -896,6 +896,20 @@ export default {
 @media (max-width: 680px) {
   .articles-hero {
     padding: 68px 0 62px;
+  }
+
+  .article-index-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .article-index-list a {
+    min-height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 9px 10px;
+    text-align: center;
   }
 
   .articles-hero p {
