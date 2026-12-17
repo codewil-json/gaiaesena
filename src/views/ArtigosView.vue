@@ -15,12 +15,245 @@
     <section class="articles-section" aria-labelledby="guides-title">
       <div class="section-wrap article-column">
         <nav class="article-index-list reveal" aria-label="Artigos por tema">
+          <a href="#inventario-heranca">Inventário e herança</a>
           <a href="#divorcio-consensual-litigioso">Divórcio</a>
           <a href="#guarda-e-convivencia">Guarda compartilhada</a>
           <a href="#verbas-rescisorias">Verbas rescisórias</a>
           <a href="#beneficio-incapacidade-inss">Benefício do INSS</a>
         </nav>
         <h2 id="guides-title" class="section-title reveal">Orientação jurídica para o dia a dia</h2>
+        <article id="inventario-heranca" class="guide-article reveal">
+          <div class="article-meta">
+            <span>Família e Sucessões</span>
+            <span>Guia informativo</span>
+          </div>
+          <img
+            class="article-cover"
+            src="/img/inventario-heranca.png"
+            alt="Documento e caneta sobre uma mesa de madeira, em um ambiente de escritório"
+            width="1344"
+            height="768"
+          >
+          <h3>Inventário: quem tem direito à herança e como funciona a partilha dos bens?</h3>
+          <p>
+            A perda de um familiar é um momento delicado, que envolve não apenas questões emocionais,
+            mas também decisões importantes relacionadas ao patrimônio deixado.
+          </p>
+          <p>
+            Entre as principais dúvidas que surgem nesse período estão: quem tem direito à herança?
+            Como os bens são divididos? É obrigatório fazer inventário? Existe prazo para iniciar o
+            procedimento?
+          </p>
+          <p>
+            O inventário é o procedimento jurídico utilizado para identificar, levantar e organizar
+            os bens, direitos e dívidas deixados por uma pessoa falecida, permitindo que o patrimônio
+            seja transmitido formalmente aos seus sucessores.
+          </p>
+          <p>
+            Entender como funciona esse processo é fundamental para evitar conflitos familiares e
+            garantir que a partilha aconteça de acordo com a legislação.
+          </p>
+
+          <h4>O que é inventário e para que ele serve?</h4>
+          <p>
+            O inventário é o procedimento destinado a identificar o patrimônio deixado pela pessoa
+            falecida, verificar eventuais dívidas e organizar a divisão dos bens entre os herdeiros e
+            demais interessados, conforme os direitos de cada um.
+          </p>
+          <p>Podem integrar o patrimônio:</p>
+          <ul>
+            <li>Imóveis, como casas, apartamentos e terrenos;</li>
+            <li>Veículos;</li>
+            <li>Valores em contas bancárias e investimentos;</li>
+            <li>Participações em empresas;</li>
+            <li>Outros bens e direitos que possuam valor econômico.</li>
+          </ul>
+          <p>Também devem ser identificadas as obrigações financeiras deixadas pelo falecido.</p>
+          <p>
+            Ao final, ocorre a partilha, que estabelece formalmente a destinação dos bens aos
+            respectivos beneficiários.
+          </p>
+
+          <h4>Quem tem direito à herança?</h4>
+          <p>
+            A definição de quem tem direito à herança depende da situação familiar, da existência de
+            testamento e das regras legais de sucessão.
+          </p>
+          <p>
+            Em linhas gerais, a legislação estabelece uma ordem de vocação hereditária, contemplando
+            diferentes categorias de sucessores.
+          </p>
+          <p>Entre os principais possíveis herdeiros estão:</p>
+          <p><strong>1. Descendentes</strong></p>
+          <p>
+            Filhos, netos e outros descendentes, observadas as regras legais de representação e
+            concorrência sucessória.
+          </p>
+          <p><strong>2. Ascendentes</strong></p>
+          <p>Pais, avós e outros ascendentes, conforme as regras aplicáveis.</p>
+          <p><strong>3. Cônjuge ou companheiro sobrevivente</strong></p>
+          <p>
+            O cônjuge ou companheiro pode ter direitos sucessórios, cuja extensão depende de fatores
+            como o regime de bens e a existência de outros herdeiros.
+          </p>
+          <p><strong>4. Colaterais</strong></p>
+          <p>
+            Irmãos, sobrinhos, tios e outros parentes colaterais podem ser chamados à sucessão nas
+            hipóteses previstas em lei.
+          </p>
+          <p>
+            É importante destacar que a ordem e a participação de cada herdeiro dependem das
+            circunstâncias concretas. O regime de bens do casamento, a existência de união estável,
+            o patrimônio particular e os bens comuns podem influenciar diretamente a partilha.
+          </p>
+
+          <h4>Qual é a diferença entre inventário judicial e extrajudicial?</h4>
+          <p>O inventário pode ser realizado pela via judicial ou extrajudicial, em cartório.</p>
+          <p><strong>Inventário judicial</strong></p>
+          <p>
+            É realizado perante o Poder Judiciário e pode ser necessário quando existem conflitos
+            entre os interessados ou situações que exigem apreciação judicial.
+          </p>
+          <p>
+            Também é aplicável às hipóteses previstas na legislação processual, observadas as
+            exceções admitidas pelas normas atuais.
+          </p>
+          <p><strong>Inventário extrajudicial</strong></p>
+          <p>É realizado em cartório, por meio de escritura pública.</p>
+          <p>
+            Em determinadas situações, pode representar uma alternativa mais simples para formalizar
+            a partilha, especialmente quando existe consenso entre os interessados e os requisitos
+            legais e normativos são atendidos.
+          </p>
+          <p>A escritura pública exige a assistência de advogado ou defensor público.</p>
+          <p>
+            A escolha da modalidade adequada depende da composição familiar, da existência de
+            testamento, da capacidade dos interessados e das circunstâncias do patrimônio.
+          </p>
+
+          <h4>Existe prazo para fazer inventário?</h4>
+          <p>Sim.</p>
+          <p>
+            O artigo 611 do Código de Processo Civil estabelece que o processo de inventário e
+            partilha deve ser instaurado em até dois meses, contados da abertura da sucessão, ou
+            seja, do falecimento.
+          </p>
+          <p>
+            A legislação também prevê prazo de doze meses para a conclusão, admitindo prorrogação
+            pelo juiz.
+          </p>
+          <p>
+            O atraso pode gerar consequências tributárias, inclusive multas relacionadas ao ITCMD,
+            conforme a legislação estadual aplicável.
+          </p>
+          <p>
+            Por isso, é importante buscar orientação jurídica para identificar os prazos e as
+            providências necessárias.
+          </p>
+
+          <h4>É possível fazer inventário mesmo quando existem dívidas?</h4>
+          <p>Sim.</p>
+          <p>
+            O inventário também serve para identificar as obrigações financeiras deixadas pela
+            pessoa falecida.
+          </p>
+          <p>As dívidas devem ser consideradas na apuração do patrimônio e no procedimento sucessório.</p>
+          <p>
+            Entretanto, os herdeiros não respondem pelas dívidas do falecido com seu patrimônio
+            pessoal de forma ilimitada.
+          </p>
+          <p>
+            De acordo com o artigo 1.792 do Código Civil, o herdeiro não responde por encargos
+            superiores às forças da herança, cabendo-lhe demonstrar o excesso, salvo quando o
+            inventário já o tiver comprovado.
+          </p>
+          <p>Isso significa que a responsabilidade deve observar os limites do patrimônio transmitido.</p>
+
+          <h4>É obrigatório contratar advogado para fazer inventário?</h4>
+          <p>Sim.</p>
+          <p>
+            Tanto no inventário judicial quanto no extrajudicial, a assistência jurídica é
+            necessária.
+          </p>
+          <p>
+            No procedimento extrajudicial, o artigo 610, § 2º, do Código de Processo Civil determina
+            expressamente que todas as partes interessadas estejam assistidas por advogado ou
+            defensor público.
+          </p>
+          <p>
+            A atuação profissional é importante para analisar documentos, verificar os direitos dos
+            herdeiros, orientar sobre questões tributárias e acompanhar a formalização da partilha.
+          </p>
+
+          <h4>O que acontece quando os herdeiros não concordam com a divisão dos bens?</h4>
+          <p>
+            Quando existem divergências sobre a divisão do patrimônio, a composição dos quinhões ou
+            o reconhecimento dos direitos de algum interessado, a questão pode exigir solução
+            judicial.
+          </p>
+          <p>
+            É importante não realizar divisões informais ou transferências patrimoniais sem avaliar
+            previamente os efeitos jurídicos.
+          </p>
+          <p>
+            Uma análise adequada pode ajudar a identificar os direitos de cada pessoa e evitar
+            conflitos que se prolonguem por anos.
+          </p>
+
+          <h4>Quais documentos geralmente são necessários para o inventário?</h4>
+          <p>A documentação pode variar de acordo com o patrimônio e a composição familiar.</p>
+          <p>Entre os documentos normalmente solicitados estão:</p>
+          <ul>
+            <li>Certidão de óbito;</li>
+            <li>Documentos pessoais do falecido;</li>
+            <li>Documentos pessoais dos herdeiros;</li>
+            <li>Certidão de casamento ou documentos que comprovem união estável, quando aplicável;</li>
+            <li>Certidões e matrículas dos imóveis;</li>
+            <li>Documentação de veículos;</li>
+            <li>Extratos e informações sobre contas e investimentos;</li>
+            <li>Documentos relativos a eventuais dívidas;</li>
+            <li>Testamento, caso exista.</li>
+          </ul>
+          <p>
+            A organização antecipada desses documentos pode facilitar o andamento do procedimento.
+          </p>
+
+          <h4>Inventário exige planejamento e orientação jurídica</h4>
+          <p>
+            A transmissão de patrimônio envolve direitos, responsabilidades e questões familiares
+            que precisam ser tratadas com cuidado.
+          </p>
+          <p>
+            Cada inventário possui particularidades. A existência de imóveis, empresas, dívidas,
+            testamentos ou divergências entre herdeiros pode modificar significativamente o
+            procedimento.
+          </p>
+          <p>
+            Por isso, compreender as possibilidades legais e buscar orientação profissional são
+            medidas importantes para garantir segurança jurídica durante a sucessão.
+          </p>
+
+          <h4>Precisa realizar um inventário?</h4>
+          <p>
+            Se você perdeu um familiar e precisa regularizar a transmissão dos bens deixados, é
+            importante entender quais procedimentos se aplicam à sua situação.
+          </p>
+          <p>
+            A Gaia &amp; Sena Advogados Associados atua na área de Família e Sucessões, oferecendo
+            orientação jurídica com atenção às particularidades de cada família.
+          </p>
+          <p>
+            Em Maceió, Alagoas, nosso compromisso é conduzir cada demanda com responsabilidade,
+            conhecimento técnico e respeito às pessoas envolvidas.
+          </p>
+          <p><strong>Gaia &amp; Sena Advogados Associados</strong></p>
+          <p><strong>Segurança jurídica. Relações humanas.</strong></p>
+          <p>Entre em contato para conhecer as possibilidades jurídicas para o seu caso.</p>
+          <p class="article-disclaimer">
+            Este artigo possui caráter informativo e não substitui a análise jurídica individualizada.
+          </p>
+        </article>
+
         <article id="divorcio-consensual-litigioso" class="guide-article reveal">
           <div class="article-meta">
             <span>Família e Sucessões</span>
@@ -283,6 +516,11 @@ export default {
     addStructuredData() {
       const topics = [
         {
+          id: 'inventario-heranca',
+          headline: 'Inventário: quem tem direito à herança e como funciona a partilha dos bens?',
+          description: 'Entenda quem pode ter direito à herança, como funciona o inventário e quais são os prazos, modalidades e documentos envolvidos.'
+        },
+        {
           id: 'divorcio-consensual-litigioso',
           headline: 'Divórcio consensual e litigioso: entenda as diferenças',
           description: 'Diferenças entre as modalidades de divórcio, etapas e pontos familiares e patrimoniais que merecem atenção.'
@@ -495,7 +733,30 @@ export default {
   line-height: 1.25;
 }
 
+.article-cover {
+  width: 100%;
+  max-height: 420px;
+  margin: 28px 0 4px;
+  object-fit: cover;
+}
+
+.guide-article h4 {
+  margin: 32px 0 12px;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: clamp(21px, 2.6vw, 27px);
+  font-weight: 500;
+  line-height: 1.3;
+}
+
 .guide-article > p {
+  color: var(--ink-soft);
+  font-size: 18px;
+  line-height: 1.9;
+}
+
+.guide-article > ul {
+  padding-left: 24px;
   color: var(--ink-soft);
   font-size: 18px;
   line-height: 1.9;
@@ -655,7 +916,15 @@ export default {
     font-size: 25px;
   }
 
+  .guide-article h4 {
+    margin-top: 26px;
+  }
+
   .guide-article > p {
+    font-size: 17px;
+  }
+
+  .guide-article > ul {
     font-size: 17px;
   }
 

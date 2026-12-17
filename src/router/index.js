@@ -31,7 +31,7 @@ const routes = [
     component: () => import(/* webpackChunkName: "artigos" */ '../views/ArtigosView.vue'),
     meta: {
       title: 'Artigos Jurídicos em Maceió | Gaia & Sena Advogados',
-      description: 'Orientações jurídicas sobre divórcio, guarda compartilhada, verbas rescisórias e benefícios do INSS, preparadas pela Gaia & Sena Advogados em Maceió, AL.'
+      description: 'Orientações jurídicas sobre inventário e herança, divórcio, guarda compartilhada, verbas rescisórias e benefícios do INSS, preparadas pela Gaia & Sena Advogados em Maceió, AL.'
     }
   }
 ]
